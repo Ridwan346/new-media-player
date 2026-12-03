@@ -1,0 +1,20 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer slate shield/frame -->
+    <path
+        android:fillColor="#1E2433"
+        android:pathData="M54,22L78,31.5V52.5C78,68.8 67.6,82.9 54,87C40.4,82.9 30,68.8 30,52.5V31.5L54,22Z" />
+    <!-- Accent play triangle -->
+    <path
+        android:fillColor="#E53935"
+        android:pathData="M47,42L66,54L47,66Z" />
+    <!-- Subtle inner highlight ring -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,25L75,33.3V52.3C75,66.9 65.9,79.6 54,83.5C42.1,79.6 33,66.9 33,52.3V33.3L54,25Z"
+        android:strokeWidth="2"
+        android:strokeColor="#3A4560" />
+</vector>
